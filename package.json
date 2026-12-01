@@ -1,0 +1,1 @@
+{"description":"Pitches an original game idea to a publisher in one line of at most 140 characters, to $MAKEFUN_OUTPUT_DIR/entry.txt","license":"MIT","name":"pitch-a-game-one-line-01","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
